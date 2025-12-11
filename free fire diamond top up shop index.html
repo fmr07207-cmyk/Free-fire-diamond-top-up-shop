@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Robotopup — Free Fire Diamond Top-up</title>
+  <style>
+    body { font-family: system-ui, sans-serif; margin: 0; background: #fff; color: #111; }
+    header { background: #0b132b; color: #fff; padding: 10px 16px; }
+    nav { display: flex; align-items: center; gap: 24px; max-width: 1080px; margin: 0 auto; }
+    .logo { font-weight: bold; color: #fff; text-decoration: none; }
+    .menu { list-style: none; display: flex; gap: 12px; margin: 0; padding: 0; }
+    .menu a { color: #d1d1d1; text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+    .menu a.active, .menu a:hover { background: #1c2541; color: #fff; }
+    main { max-width: 1080px; margin: 24px auto; padding: 0 16px; }
+    section { display: none; }
+    section.active { display: block; }
+    h1, h2 { margin: 12px 0; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { border: 1px solid #ddd; padding: 8px; }
+    footer { margin-top: 40px; padding: 20px; background: #f3f3f3; text-align: center; }
+    form label { display: block; margin: 8px 0; }
+    input, select, textarea, button { padding: 10px; border: 1px solid #ccc; border-radius: 6px; width: 100%; max-width: 420px; }
+    button { background: #0b132b; color: #fff; border: none; cursor: pointer; }
+    button:hover { background: #1c2541; }
+  </style>
+</head>
+<body>
+  <header>
+    <nav>
+      <a class="logo" href="#" data-route="home">Robotopup</a>
+      <ul class="menu">
+        <li><a href="#" data-route="home" class="active">হোম</a></li>
+        <li><a href="#" data-route="pricing">প্যাকেজ</a></li>
+        <li><a href="#" data-route="dashboard">ড্যাশবোর্ড</a></li>
+        <li><a href="#" data-route="orders">অর্ডার</a></li>
+        <li><a href="#" data-route="contact">যোগাযোগ</a></li>
+        <li><a href="#" data-route="login">লগইন</a></li>
+        <li><a href="#" data-route="signup">সাইন আপ</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="app">
+    <!-- Home -->
+    <section id="home" class="active">
+      <h1>দ্রুত ও নিরাপদ Free Fire ডায়মন্ড টপ-আপ</h1>
+      <p>কয়েক সেকেন্ডে সফল টপ-আপ — ট্রাস্টেড সার্ভিস, সিকিউর পেমেন্ট, এবং ইনস্ট্যান্ট ডেলিভারি।</p>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing">
+      <h1>ডায়মন্ড প্যাকেজ</h1>
+      <table>
+        <thead><tr><th>প্যাকেজ</th><th>ডায়মন্ড</th><th>মূল্য</th><th>অ্যাকশন</th></tr></thead>
+        <tbody>
+          <tr><td>Starter</td><td>100</td><td>৳120</td><td><a href="#" data-route="login">কিনুন</a></td></tr>
+          <tr><td>Standard</td><td>310</td><td>৳345</td><td><a href="#" data-route="login">কিনুন</a></td></tr>
+          <tr><td>Pro</td><td>520</td><td>৳585</td><td><a href="#" data-route="login">কিনুন</a></td></tr>
+          <tr><td>Ultra</td><td>1080</td><td>৳1230</td><td><a href="#" data-route="login">কিনুন</a></td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- Login -->
+    <section id="login">
+      <h1>লগইন</h1>
+      <form id="loginForm">
+        <label>ইমেইল<input type="email" name="email" required></label>
+        <label>পাসওয়ার্ড<input type="password" name="password" required></label>
+        <button type="submit">লগইন</button>
+      </form>
+    </section>
+
+    <!-- Signup -->
+    <section id="signup">
+      <h1>সাইন আপ</h1>
+      <form id="signupForm">
+        <label>ইমেইল<input type="email" name="email" required></label>
+        <label>পাসওয়ার্ড<input type="password" name="password" required></label>
+        <button type="submit">সাইন আপ</button>
+      </form>
+    </section>
+
+    <!-- Dashboard -->
+    <section id="dashboard">
+      <h1>ড্যাশবোর্ড</h1>
+      <form id="topupForm">
+        <label>Player ID<input type="text" name="playerId" required></label>
+        <label>প্যাকেজ<select name="package" required>
+          <option value="100">100 Diamonds</option>
+          <option value="310">310 Diamonds</option>
+          <option value="520">520 Diamonds</option>
+          <option value="1080">1080 Diamonds</option>
+        </select></label>
+        <button type="submit">অর্ডার করুন</button>
+      </form>
+    </section>
+
+    <!-- Orders -->
+    <section id="orders">
+      <h1>অর্ডার</h1>
+      <p>আপনার অর্ডার Firestore এ সেভ হবে।</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h1>যোগাযোগ</h1>
+      <p>ঠিকানা: Example Road, Dhaka</p>
+      <p>Telegram: <a href="https://t.me/+A2PIhF0vArUxZjll" target="_blank">আমাদের চ্যানেল</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Robotopup Clone</p>
+  </footer>
+
+  <!-- Firebase SDK -->
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword, createUserWithEmailAndPassword } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-auth.js";
+    import { getFirestore, collection, addDoc } from "https://www.gstatic.com/firebasejs/11.0.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyA5v8LPgz8LPZ33HJYS3M9VfaXlHXqsOo4",
+      authDomain: "free-fire-diamond-top-up-shop.firebaseapp.com",
+      projectId: "free-fire-diamond-top-up-shop",
+      storageBucket: "free-fire-diamond-top-up-shop.firebasestorage.app",
+      messagingSenderId: "109181297406",
+      appId: "1:109181297406:web:e57352ee93dee93c3b7baf"
+    };
+
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+
+    // Login
+    document.getElementById("loginForm")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email = e.target.email.value;
+      const password = e.target.password.value;
+      try {
+        await signInWithEmailAndPassword(auth, email, password);
+        alert("লগইন সফল!");
+        location.hash = "dashboard";
+      } catch (err) {
+        alert("লগইন ব্যর্থ: " + err.message);
+      }
+    });
+
+    // Signup
+    document.getElementById("signupForm")?.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const email = e.target.email.value;
+      const password = e.target.password.value;
+      try {
+        await createUserWithEmailAnd
